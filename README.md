@@ -5,9 +5,8 @@
 </p>
 
 <p align="center">
-  Hey, I’m <b>Daniel</b> — <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25"><br/>
-  Some folks know me as <b>jooncco</b>.<br/>
-  I go by a few names, but everything I do connects back to one thing: building things that matter.<br/>
+  Hey, I’m Junha — <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25"><br/>
+  I go by a few names, but everything I do connects back to one thing: <b>building things that matter.</b><br/>
   Take a look around — you might find something that sparks your interest:<br/><br/>
   <a href="https://jooncco.me">
     <img alt="Website" src="https://img.shields.io/website?down_color=inactive&down_message=jooncco.me&style=flat-square&up_color=9cf&up_message=jooncco.me&url=https://jooncco.me">
